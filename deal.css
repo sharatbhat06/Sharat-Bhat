@@ -1,0 +1,58 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: rgb(217, 236, 217); 
+}
+
+
+.deal-page {
+    width: 420px;
+    margin: 80px auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+
+.deal-page h1,
+.deal-page h2 {
+    color: darkgreen;
+    margin-bottom: 5px;
+}
+
+.deal-page > p {
+    color: gray;
+    margin-bottom: 20px;
+}
+
+
+.deal-box {
+    background-color: rgb(240, 248, 240);
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+}
+
+
+.deal-box p:first-child {
+    font-size: 16px;
+}
+
+
+.deal-box p:last-child {
+    color: green;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+
+.back-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 18px;
+    background-color: forestgreen;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
